@@ -49,7 +49,7 @@
     "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
     "description_zh": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
     "source_url": "https://github.com/jakubkrehel/skills/tree/main/skills/better-ui",
-    "commit": "0a657eaee0c43cbc6ec32ccb92abe9a946c972a6",
+    "commit": "102958398bc713f27ac352d84c0d3efce0544e95",
     "file": "SKILL.md",
     "branch": "main",
     "tags": [
@@ -65,7 +65,7 @@
     "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
     "description_zh": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
     "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-ux-pro-max",
-    "commit": "c07c6f51911d87841fefb4589e0ebeeb39e3b6d7",
+    "commit": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
     "file": "SKILL.md",
     "branch": "main",
     "tags": [
